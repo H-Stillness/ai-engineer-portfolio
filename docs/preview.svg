@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Portfolio page layout preview">
+  <rect width="1200" height="630" fill="#0B0E10"/>
+  <rect x="0" y="0" width="1200" height="56" fill="#11161A"/>
+  <line x1="0" y1="56" x2="1200" y2="56" stroke="#26312F"/>
+  <text x="48" y="34" fill="#A6B2AE" font-family="monospace" font-size="14">钟亚杰 / Ernestjackson</text>
+  <text x="760" y="34" fill="#A6B2AE" font-family="monospace" font-size="13">01 简介   02 技能   03 经历   04 项目   05 博客   06 联系</text>
+
+  <text x="48" y="132" fill="#E8EDEA" font-family="sans-serif" font-size="48" font-weight="700">钟亚杰</text>
+  <text x="48" y="170" fill="#8FE0A8" font-family="monospace" font-size="14">01 / 简介</text>
+  <text x="48" y="206" fill="#A6B2AE" font-family="sans-serif" font-size="18">AI 应用开发工程师 · LLM / Agent 方向 · 工业 × AI 交叉</text>
+
+  <rect x="48" y="238" width="150" height="40" rx="4" fill="#8FE0A8"/>
+  <text x="73" y="264" fill="#0B0E10" font-family="sans-serif" font-size="14" font-weight="600">查看项目</text>
+  <rect x="210" y="238" width="120" height="40" rx="4" fill="none" stroke="#5A6D67"/>
+  <text x="235" y="264" fill="#E8EDEA" font-family="sans-serif" font-size="14">联系我</text>
+
+  <rect x="690" y="100" width="462" height="230" rx="6" fill="#090C0D" stroke="#3A4A46"/>
+  <text x="714" y="132" fill="#8FE0A8" font-family="monospace" font-size="14">$ whoami</text>
+  <text x="714" y="168" fill="#7E8C88" font-family="monospace" font-size="13">name:    钟亚杰</text>
+  <text x="714" y="196" fill="#7E8C88" font-family="monospace" font-size="13">focus:   LLM · Agent · RAG</text>
+  <text x="714" y="224" fill="#7E8C88" font-family="monospace" font-size="13">exp:     1 year</text>
+  <text x="714" y="252" fill="#7E8C88" font-family="monospace" font-size="13">status:  开放交流</text>
+  <circle cx="716" cy="248" r="3" fill="#8FE0A8"/>
+
+  <line x1="48" y1="340" x2="1152" y2="340" stroke="#26312F"/>
+  <text x="48" y="390" fill="#E8B46A" font-family="monospace" font-size="30" font-weight="600">98.4%</text>
+  <text x="48" y="414" fill="#7E8C88" font-family="sans-serif" font-size="12">主意图识别 123/125</text>
+  <line x1="300" y1="356" x2="300" y2="418" stroke="#26312F"/>
+  <text x="330" y="390" fill="#E8B46A" font-family="monospace" font-size="30" font-weight="600">100+</text>
+  <text x="330" y="414" fill="#7E8C88" font-family="sans-serif" font-size="12">MCP 工程操作工具</text>
+  <line x1="560" y1="356" x2="560" y2="418" stroke="#26312F"/>
+  <text x="590" y="390" fill="#E8B46A" font-family="monospace" font-size="30" font-weight="600">1000+</text>
+  <text x="590" y="414" fill="#7E8C88" font-family="sans-serif" font-size="12">并发用户</text>
+
+  <line x1="0" y1="450" x2="1200" y2="450" stroke="#26312F"/>
+  <g font-family="monospace" font-size="13">
+    <rect x="48" y="482" width="170" height="42" rx="4" fill="#171D22" stroke="#26312F"/><text x="68" y="508" fill="#A6B2AE">02 / SKILLS</text>
+    <rect x="234" y="482" width="170" height="42" rx="4" fill="#171D22" stroke="#26312F"/><text x="254" y="508" fill="#A6B2AE">03 / EXPERIENCE</text>
+    <rect x="420" y="482" width="170" height="42" rx="4" fill="#171D22" stroke="#26312F"/><text x="440" y="508" fill="#A6B2AE">04 / PROJECTS</text>
+    <rect x="606" y="482" width="170" height="42" rx="4" fill="#171D22" stroke="#26312F"/><text x="626" y="508" fill="#A6B2AE">05 / BLOG · 18</text>
+    <rect x="792" y="482" width="170" height="42" rx="4" fill="#171D22" stroke="#26312F"/><text x="812" y="508" fill="#A6B2AE">06 / CONTACT</text>
+  </g>
+  <text x="48" y="580" fill="#7E8C88" font-family="monospace" font-size="12">Plain HTML / CSS / JS · No build · No trackers</text>
+  <text x="1050" y="580" fill="#7E8C88" font-family="monospace" font-size="12">EdgeOne Makers</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="terminal prompt">
+  <rect width="64" height="64" rx="10" fill="#0B0E10"/>
+  <rect x="1" y="1" width="62" height="62" rx="9" fill="none" stroke="#3A4A46"/>
+  <path d="M16 22l10 10-10 10" fill="none" stroke="#8FE0A8" stroke-width="5" stroke-linecap="square"/>
+  <path d="M32 42h16" fill="none" stroke="#8FE0A8" stroke-width="5" stroke-linecap="square"/>
+</svg>
